@@ -1,0 +1,22 @@
+{
+  "CommonMsg_USen.release/TalkWorld.msbt#0000": "Hmm...",
+  "CommonMsg_USen.release/TalkWorld.msbt#0001": "Os Octarianos...",
+  "CommonMsg_USen.release/TalkWorld.msbt#0002": "Ei...",
+  "CommonMsg_USen.release/TalkWorld.msbt#0003": "Você apareceu!{TAG:0000:0004:}Assim que vi você andando sem rumo\\npela praça, soube que era a pessoa certa.{TAG:0000:0004:}Sou a {TAG:0000:0003:0000}Marie{TAG:0000:0003:ffff}. Sei que provavelmente está\\nmeio deslumbrado, mas precisa superar isso.",
+  "CommonMsg_USen.release/TalkWorld.msbt#0004": "Sim, eu MESMA, a {TAG:0000:0003:0000}Marie{TAG:0000:0003:ffff}.\\nSabe... das {TAG:0000:0003:0000}Irmãs Lula{TAG:0000:0003:ffff}.",
+  "CommonMsg_USen.release/TalkWorld.msbt#0005": "Você nunca ouviu falar de mim?{TAG:0001:0000:4b000000} Tá falando sério?",
+  "CommonMsg_USen.release/TalkWorld.msbt#0006": "Bem, você claramente não entende nada de cultura,{TAG:0001:0000:2d000000}\\nmas vai servir.",
+  "CommonMsg_USen.release/TalkWorld.msbt#0007": "É que eu tenho uma... coisinha em que preciso\\nda sua ajuda.",
+  "CommonMsg_USen.release/TalkWorld.msbt#0008": "Você já deve ter ouvido que o {TAG:0000:0003:0000}Grande Peixe Zap{TAG:0000:0003:ffff}\\nque fornece energia à {TAG:0000:0003:0000}Praça de Inkopolis{TAG:0000:0003:ffff} desapareceu.{TAG:0000:0004:}Na verdade, não é só que ele sumiu —\\nfoi sequestrado pelos {TAG:0000:0003:0000}Octarianos{TAG:0000:0003:ffff}!",
+  "CommonMsg_USen.release/TalkWorld.msbt#0009": "Como sei disso? À primeira vista, posso\\nparecer só uma estrela pop absurdamente\\ntalentosa...{TAG:0000:0004:}Mas, na verdade... sou a Agente 2 do Novo\\nEsquadrão Bico de Lula, uma sociedade secreta de\\nheróis que salva o mundo dos Octarianos!{TAG:0000:0004:}Tenho tentado vigiar os Octarianos\\nnas horas vagas, mas\\nvivo ocupada.",
+  "CommonMsg_USen.release/TalkWorld.msbt#0010": "{TAG:0006:0000:}{TAG:0000:0003:0200}(Quem dera a Callie estivesse aqui para ajudar...){TAG:0000:0003:ffff}{END:0006:0000}{TAG:0001:0000:3c000000}\\nCof, cof...",
+  "CommonMsg_USen.release/TalkWorld.msbt#0011": "Preciso que VOCÊ traga o {TAG:0000:0003:0000}Grande Peixe Zap\\n{TAG:0000:0003:ffff}de volta dos Octarianos gosmentos!\\nO que me diz? Topa?",
+  "CommonMsg_USen.release/TalkWorld.msbt#0012": "...",
+  "CommonMsg_USen.release/TalkWorld.msbt#0013": "*cof*",
+  "CommonMsg_USen.release/TalkWorld.msbt#0014": "E{TAG:0001:0000:05000000}n{TAG:0001:0000:05000000}t{TAG:0001:0000:05000000}ã{TAG:0001:0000:05000000}ã{TAG:0001:0000:05000000}ã{TAG:0001:0000:05000000}ã{TAG:0001:0000:05000000}ã{TAG:0001:0000:05000000}ã{TAG:0001:0000:05000000}ã{TAG:0001:0000:05000000}ã{TAG:0001:0000:05000000}ã...",
+  "CommonMsg_USen.release/TalkWorld.msbt#0015": "{TAG:0001:0000:3c000000}Vou interpretar esse silêncio constrangedor como um sim.",
+  "CommonMsg_USen.release/TalkWorld.msbt#0016": "Bem-vindo à equipe! Agora você é o {TAG:0000:0003:0000}Agente 4{TAG:0000:0003:ffff}\\ndo {TAG:0000:0003:0000}Novo Esquadrão Bico de Lula{TAG:0000:0003:ffff}.",
+  "CommonMsg_USen.release/TalkWorld.msbt#0017": "Até comprei um {TAG:0000:0003:0000}Uniforme de Herói{TAG:0000:0003:ffff}\\nnovinho como bônus de contratação.{TAG:0000:0004:}E olha só — ficou perfeito em você!\\n{TAG:0006:0000:}{TAG:0000:0003:0200}(Nada mal para uma roupa de segunda mão.){TAG:0000:0003:ffff}{END:0006:0000}",
+  "CommonMsg_USen.release/TalkWorld.msbt#0018": "Agora vamos arrancar os membros dos Octarianos...\\num por um{TAG:0001:0000:1e000000} por um, por um, por um...{TAG:0001:0000:3c000000}\\nBom... você entendeu.",
+  "CommonMsg_USen.release/TalkWorld.msbt#0019": "Ah, sim — as entradas para o {TAG:0000:0003:0000}reino\\nOctariano{TAG:0000:0003:ffff} são invisíveis, então você precisa pintar\\npara revelá-las."
+}

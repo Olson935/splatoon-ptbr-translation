@@ -1,0 +1,22 @@
+# Dumps, instalações e dados originais dos jogos
+*.xci
+*.nsp
+*.nca
+*.romfs
+*.nso
+*.bin
+/dumps/
+/originals/
+/private-input/
+/build/
+/dist/
+
+# Python temporaries
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
