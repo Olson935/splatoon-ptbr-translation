@@ -15,6 +15,12 @@ Registre aqui termos recorrentes e decisões que devem permanecer consistentes n
 | Booyah! | Booyah! | Comando de comunicação da equipe. | Splatoon 2 |
 | Agent 8 | Agente 8 | Personagem jogável da Octo Expansion. | Splatoon 2 |
 | Power Eggs | Ovos de Poder | Moeda/coletável da campanha. | Splatoon 2 |
+| Sting Ray | Raio de Tinta | Especial de disparo contínuo. | Splatoon 2 |
+| Rolonium | Rolonium | Objeto cilíndrico da campanha; manter o nome do jogo. | Splatoon 2 |
+| Octopod | Octópode | Inimigo da campanha. | Splatoon 2 |
+| Mini Zapfish | Mini Peixe Zap | Coletável da campanha. | Splatoon 2 |
+| Splash Wall | Barreira de Tinta | Subarma defensiva. | Splatoon 2 |
+| Bomb Launcher | Lançador de Bombas | Especial da campanha. | Splatoon 2 |
 | Great Zapfish | Grande Peixe Zap | Fonte de energia de Inkopolis Square. | Splatoon 2 |
 | Inkopolis Square | Praça de Inkopolis | Praça central do jogo. | Splatoon 2 |
 | Squid Sisters | Irmãs Lula | Dupla musical formada por Callie e Marie. | Splatoon 2 |
