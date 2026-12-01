@@ -3,7 +3,7 @@
 - Região/build: USen (inglês dos EUA)
 - Versão/atualização: 5.5.2 (informada pelo usuário; dump do Eden com atualização aplicada)
 - Idioma de origem: inglês
-- Estado: tradução em andamento (1.290 de 9.211 entradas traduzidas)
+- Estado: tradução em andamento (1.755 de 9.211 entradas traduzidas)
 
 Os arquivos-fonte de mensagens e interface estão em `../../private-input/splatoon-2/Message/` e são cópias locais do dump. Os textos PT-BR e notas específicas devem ficar em `pt-BR/`. Registre aqui qualquer diferença de formato ou compatibilidade desta build.
 

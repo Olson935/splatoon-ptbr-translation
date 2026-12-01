@@ -21,6 +21,18 @@ Registre aqui termos recorrentes e decisões que devem permanecer consistentes n
 | Mini Zapfish | Mini Peixe Zap | Coletável da campanha. | Splatoon 2 |
 | Splash Wall | Barreira de Tinta | Subarma defensiva. | Splatoon 2 |
 | Bomb Launcher | Lançador de Bombas | Especial da campanha. | Splatoon 2 |
+| Turf War | Guerra Territorial | Modo de batalha casual. | Splatoon 2 |
+| Splat Zones | Zonas de Tinta | Modo ranqueado. | Splatoon 2 |
+| Tower Control | Controle da Torre | Modo ranqueado. | Splatoon 2 |
+| Clam Blitz | Batalha de Conchas | Modo ranqueado. | Splatoon 2 |
+| Hero Roller | Rolo de Herói | Arma do modo herói. | Splatoon 2 |
+| Hero Charger | Carregador de Herói | Arma do modo herói. | Splatoon 2 |
+| Hero Dualies | Duplas de Herói | Arma do modo herói. | Splatoon 2 |
+| Hero Brella | Brella de Herói | Arma do modo herói. | Splatoon 2 |
+| Hero Splatling | Metralhadora de Herói | Arma do modo herói. | Splatoon 2 |
+| Hero Blaster | Lançador de Herói | Arma do modo herói. | Splatoon 2 |
+| Hero Slosher | Balde de Herói | Arma do modo herói. | Splatoon 2 |
+| Herobrush | Pincel de Herói | Arma do modo herói. | Splatoon 2 |
 | Great Zapfish | Grande Peixe Zap | Fonte de energia de Inkopolis Square. | Splatoon 2 |
 | Inkopolis Square | Praça de Inkopolis | Praça central do jogo. | Splatoon 2 |
 | Squid Sisters | Irmãs Lula | Dupla musical formada por Callie e Marie. | Splatoon 2 |
