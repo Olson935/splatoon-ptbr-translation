@@ -14,7 +14,7 @@ Trate cada jogo separadamente, registrando região, versão/atualização e idio
 
 ## Estado atual
 
-Tradução de Splatoon 2 em andamento: o catálogo inicial de inglês dos EUA contém 9.211 entradas de texto, das quais 6.395 já foram traduzidas. Um overlay parcial de teste foi montado e instalado no Eden; a tradução completa ainda não está pronta.
+Tradução de Splatoon 2 em andamento: o catálogo inicial de inglês dos EUA contém 9.211 entradas de texto, das quais 6.452 já foram traduzidas. Um overlay parcial de teste foi montado e instalado no Eden; a tradução completa ainda não está pronta.
 
 Planilha de acompanhamento: `docs/progresso-traducao-splatoon-2.xlsx`.
 
