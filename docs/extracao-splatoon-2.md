@@ -5,7 +5,7 @@
 - Idioma-fonte: inglês dos EUA (`USen`).
 - Arquivos: `CommonMsg_USen.release.szs` e `LayoutMsg_USen.release.szs`.
 - Resultado: 331 arquivos MSBT analisados, 9.211 entradas catalogadas; 6 entradas estão vazias no original.
-- Progresso: 5.778 entradas traduzidas nos lotes `001` a `103`; os lotes de revisão de layout estão identificados nos nomes dos arquivos.
+- Progresso: 5.884 entradas traduzidas nos lotes `001` a `103`; os lotes de revisão de layout estão identificados nos nomes dos arquivos.
 
 O extrator descompacta Yaz0, lê os arquivos SARC/MSBT, mantém os IDs e labels, representa códigos de controle como `{TAG:...}` / `{END:...}` e converte quebras de linha explícitas para `\n`. O aplicador de lotes recusa traduções que omitam esses marcadores.
 
