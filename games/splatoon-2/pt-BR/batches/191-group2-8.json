@@ -1,0 +1,23 @@
+{
+  "LayoutMsg_USen.release/Mth_Timer_00.msbt#0000": "Entrando na próxima batalha.",
+  "LayoutMsg_USen.release/Mth_Timer_00.msbt#0001": "Aguardando uma vaga de jogador.\\n(Entrará quando houver espaço.)",
+  "LayoutMsg_USen.release/Mth_Timer_00.msbt#0002": "{TAG:00FA:0000:000001cd}:{TAG:00FA:0009:010001cd}",
+  "LayoutMsg_USen.release/Mth_Timer_00.msbt#0003": "Aguardando",
+  "LayoutMsg_USen.release/Mth_Timer_00.msbt#0004": "Vendo resultados",
+  "LayoutMsg_USen.release/Mth_Timer_00.msbt#0005": "Batalha termina em",
+  "LayoutMsg_USen.release/Mth_Timer_00.msbt#0006": "Prorrogação!",
+  "LayoutMsg_USen.release/Mth_Timer_00.msbt#0007": "Saguão",
+  "CommonMsg_USen.release/Octa_Fld_OctBoxSashi_OctMsn.msbt#0000": "Destrua todas as caixas-alvo\\ncom tinta limitada.",
+  "CommonMsg_USen.release/Octa_Fld_OctBoxSashi_OctMsn.msbt#0001": "Estude o movimento das caixas e\\ntente não gastar tinta ao atirar.",
+  "CommonMsg_USen.release/Octa_Fld_OctBoxSashi_OctMsn.msbt#0002": "Começaremos quando você entrar.",
+  "CommonMsg_USen.release/Octa_Fld_OctBoxSashi_OctMsn.msbt#0003": "Destruir as caixas-alvo também\\nelimina os Lavadores Octo.",
+  "CommonMsg_USen.release/Octa_Fld_OctBoxSashi_OctMsn.msbt#0004": "Economize o máximo de tinta!",
+  "CommonMsg_USen.release/Octa_Fld_OctBoxSashi_OctMsn.msbt#0005": "Veja o movimento—depois detona eles!",
+  "CommonMsg_USen.release/Octa_Fld_OctBoxSashi_OctMsn.msbt#0006": "O próximo é o último conjunto!\\nDê tudo de si!",
+  "CommonMsg_USen.release/Octa_TalkAtarime_Departure.msbt#0000": "Não tem muita coisa aqui...\\nQue tal subir a rampa?",
+  "CommonMsg_USen.release/Octa_TalkAtarime_Departure.msbt#0001": "Este lugar parece abandonado...",
+  "CommonMsg_USen.release/Octa_TalkAtarime_Departure.msbt#0002": "Eu e o Agente 3 ficávamos de vigia\\nno Vale Octo...",
+  "CommonMsg_USen.release/Octa_TalkAtarime_Departure.msbt#0003": "Onde diabos o Agente 3\\nfoi parar...",
+  "CommonMsg_USen.release/Octa_TalkAtarime_Departure.msbt#0004": "Sou velho demais para isso...",
+  "CommonMsg_USen.release/Octa_TalkAtarime_Departure.msbt#0005": "Minhas costas doem..."
+}

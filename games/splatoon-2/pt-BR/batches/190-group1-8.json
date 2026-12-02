@@ -1,0 +1,22 @@
+{
+  "LayoutMsg_USen.release/Plz_AmiiboOperation_00.msbt#0000": "Controles",
+  "LayoutMsg_USen.release/Plz_AmiiboOperation_00.msbt#0001": "Tirar foto",
+  "LayoutMsg_USen.release/Plz_AmiiboOperation_00.msbt#0002": "Voltar",
+  "LayoutMsg_USen.release/Plz_AmiiboOperation_00.msbt#0003": "Trocar etapa",
+  "LayoutMsg_USen.release/Lby_WalkThrough_00.msbt#0000": "Modo",
+  "LayoutMsg_USen.release/Lby_WalkThrough_00.msbt#0001": "Etapa",
+  "LayoutMsg_USen.release/Lby_WalkThrough_00.msbt#0002": "Voltar",
+  "LayoutMsg_USen.release/VS_BeatMessage_00.msbt#0000": "Eliminou {TAG:0003:0000:00000000}!",
+  "LayoutMsg_USen.release/VS_BeatMessage_00.msbt#0001": "Agente 3 derrotado!",
+  "LayoutMsg_USen.release/VS_BeatMessage_00.msbt#0002": "Agente 3 Interior derrotado!",
+  "LayoutMsg_USen.release/Lby_PasswordEntry_00.msbt#0000": "Digite a senha",
+  "LayoutMsg_USen.release/Lby_PasswordEntry_00.msbt#0001": "Apagar",
+  "LayoutMsg_USen.release/Plz_AmiiboStart_00.msbt#0000": "Encoste o amiibo no ponto NFC.",
+  "LayoutMsg_USen.release/Plz_AmiiboStart_00.msbt#0001": "Mais uma vez",
+  "CommonMsg_USen.release/CoopCmnMsg.msbt#0000": "{TAG:00FA:0004:000001cd}p",
+  "LayoutMsg_USen.release/Coop_StageName_00.msbt#0000": "Nível de Perigo MÁXIMO!!",
+  "LayoutMsg_USen.release/Msn_Rogaining_00.msbt#0000": "Falta {TAG:00FA:0000:000000cd}!",
+  "LayoutMsg_USen.release/Oct_Finish_00.msbt#0000": "TESTE\\nAPROVADO!",
+  "LayoutMsg_USen.release/Tut_TutorialPicture_00.msbt#0005": "SPLATOON 2",
+  "CommonMsg_USen.release/GearSkillExplain.msbt#0000": ""
+}

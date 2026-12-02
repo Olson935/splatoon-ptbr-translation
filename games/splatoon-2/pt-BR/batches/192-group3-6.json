@@ -1,0 +1,18 @@
+{
+  "LayoutMsg_USen.release/Plm_PlayerMake_00.msbt#0000": "Escolha um Inkling!",
+  "LayoutMsg_USen.release/Plm_PlayerMake_00.msbt#0001": "Agora escolha um{TAG:0000:0003:0100} tom de pele{TAG:0000:0003:ffff}!",
+  "LayoutMsg_USen.release/Plm_PlayerMake_00.msbt#0002": "Escolha a {TAG:0000:0003:0100}cor dos{TAG:0000:0003:ffff} olhos!",
+  "LayoutMsg_USen.release/Plm_PlayerMake_00.msbt#0003": "Gostou do seu {TAG:0000:0003:0100}cabelo{TAG:0000:0003:ffff}?",
+  "LayoutMsg_USen.release/Plm_PlayerMake_00.msbt#0004": "E agora escolha sua {TAG:0000:0003:0100}calça{TAG:0000:0003:ffff}!",
+  "LayoutMsg_USen.release/Plm_PlayerMake_00.msbt#0005": "Tudo bem assim?\\n(Você pode mudar tudo\\ndepois, se quiser!)",
+  "LayoutMsg_USen.release/Plm_PlayerMake_00.msbt#0006": "Girar",
+  "LayoutMsg_USen.release/Plm_PlayerMake_00.msbt#0007": "Garota",
+  "LayoutMsg_USen.release/Plm_PlayerMake_00.msbt#0008": "Garoto",
+  "LayoutMsg_USen.release/Plm_PlayerMake_00.msbt#0009": "Espera!",
+  "LayoutMsg_USen.release/Plm_PlayerMake_00.msbt#0010": "Sim!",
+  "LayoutMsg_USen.release/Plm_PlayerMake_00.msbt#0011": "Garota Inkling",
+  "LayoutMsg_USen.release/Plm_PlayerMake_00.msbt#0012": "Garoto Inkling",
+  "LayoutMsg_USen.release/Plm_PlayerMake_00.msbt#0013": "Escolha um!",
+  "LayoutMsg_USen.release/Plm_PlayerMake_00.msbt#0014": "Garota Octoling",
+  "LayoutMsg_USen.release/Plm_PlayerMake_00.msbt#0015": "Garoto Octoling"
+}

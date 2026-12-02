@@ -1,0 +1,12 @@
+{
+  "LayoutMsg_USen.release/Msn_CheckPoint_00.msbt#0000": "Ponto de Controle",
+  "LayoutMsg_USen.release/Msn_CheckPoint_00.msbt#0001": "Ponto final!",
+  "LayoutMsg_USen.release/Plz_CoopGift_00.msbt#0001": "x{TAG:00FA:0001:000001cd}",
+  "LayoutMsg_USen.release/Plz_CoopGift_00.msbt#0004": "×{TAG:00FA:0000:000001cd}",
+  "CommonMsg_USen.release/ErrorViewer.msbt#0000": "Erro de comunicação.\\n\\nSe repetir, reinicie o console.\\n\\nTente de novo. Ajuda: site da Nintendo.",
+  "CommonMsg_USen.release/PreviewWidth_NotInGame.msbt#0000": "WWWWWWWWWW",
+  "LayoutMsg_USen.release/Coop_Target_00.msbt#0000": "Alerta de Chefão Salmonid!",
+  "LayoutMsg_USen.release/Msn_Skip_00.msbt#0000": "Pular",
+  "LayoutMsg_USen.release/Oct_LastStageNext_00.msbt#0000": "PRÓXIMA\\nFASE!",
+  "LayoutMsg_USen.release/VS_Caution_00.msbt#0000": "A conexão está instável."
+}

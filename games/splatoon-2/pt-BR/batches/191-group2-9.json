@@ -1,0 +1,17 @@
+{
+  "LayoutMsg_USen.release/Plz_Title_00.msbt#0000": "Aperte",
+  "LayoutMsg_USen.release/Plz_Title_00.msbt#0001": "{TAG:0002:0006:6400000000000000}   {TAG:0002:0007:6400000000000000}",
+  "LayoutMsg_USen.release/Plz_Title_00.msbt#0002": "ver.{TAG:0003:0001:}",
+  "LayoutMsg_USen.release/Plz_Title_00.msbt#0003": "© 2017 Nintendo",
+  "LayoutMsg_USen.release/Plz_Title_00.msbt#0004": "Splatoon 2: Splatfest World Premiere",
+  "LayoutMsg_USen.release/Plz_ChoseGear_00.msbt#0000": "Manter equipamento antigo",
+  "LayoutMsg_USen.release/Plz_ChoseGear_00.msbt#0001": "Comprar equipamento novo",
+  "LayoutMsg_USen.release/Plz_ChoseGear_00.msbt#0002": "Seu equipamento",
+  "LayoutMsg_USen.release/Plz_ChoseGear_00.msbt#0003": "Equipamento encomendado",
+  "LayoutMsg_USen.release/MiiverseMain.msbt#0000": "Publicar",
+  "LayoutMsg_USen.release/MiiverseMain.msbt#0001": "Mover",
+  "LayoutMsg_USen.release/MiiverseMain.msbt#0002": "Salvar e sair",
+  "LayoutMsg_USen.release/VS_MapAnnounce_00.msbt#0000": "",
+  "LayoutMsg_USen.release/VS_MapAnnounce_00.msbt#0001": "Ponto de Renascimento",
+  "LayoutMsg_USen.release/VS_MapAnnounce_00.msbt#0002": "Aperte {TAG:0002:0017:4600000000000000} enquanto segura\\n{TAG:0002:001F:4600000000000000} para dar um Superpulo."
+}

@@ -1,0 +1,22 @@
+{
+  "LayoutMsg_USen.release/Tut_ExpController_00.msbt#0000": "Resetar câmera",
+  "LayoutMsg_USen.release/Tut_ExpController_00.msbt#0001": "Mover",
+  "LayoutMsg_USen.release/Tut_ExpController_00.msbt#0002": "Girar",
+  "LayoutMsg_USen.release/Tut_ExpController_00.msbt#0003": "Atirar",
+  "LayoutMsg_USen.release/Tut_ExpController_00.msbt#0004": "Lula",
+  "LayoutMsg_USen.release/Tut_ExpController_00.msbt#0005": "Bomba",
+  "LayoutMsg_USen.release/Tut_ExpController_00.msbt#0006": "Pular",
+  "LayoutMsg_USen.release/Tut_ExpController_00.msbt#0007": "Resetar câmera",
+  "LayoutMsg_USen.release/Wdm_MainTV_00.msbt#0000": "Menu",
+  "LayoutMsg_USen.release/Wdm_MainTV_00.msbt#0001": "Trocar arma",
+  "LayoutMsg_USen.release/Wdm_MainTV_00.msbt#0002": "Salve mais {TAG:0000:0003:0000}{TAG:00FA:0000:000001cd}{TAG:0000:0003:ffff} Peixes Zap!",
+  "LayoutMsg_USen.release/Wdm_MainTV_00.msbt#0003": "Ao {TAG:0000:0003:0000}Caldeirão do Chefe{TAG:0000:0003:ffff}!",
+  "LayoutMsg_USen.release/Wdm_MainTV_00.msbt#0004": "Para a {TAG:0000:0003:0000}próxima área{TAG:0000:0003:ffff}!",
+  "LayoutMsg_USen.release/Wdm_MainTV_00.msbt#0005": "",
+  "LayoutMsg_USen.release/Wdm_MainTV_00.msbt#0006": "+{TAG:00FA:0002:000001cd}",
+  "CommonMsg_USen.release/TalkLobbyCoop.msbt#0000": "Na hora certa, garoto.\\nTenho trabalho pra você.",
+  "CommonMsg_USen.release/TalkLobbyCoop.msbt#0001": "Ei, garoto. Quer ajudar a moldar\\no futuro de Inkopolis?{TAG:0000:0004:}Bem-vindo à Grizzco Industries.\\nSou o Sr. Grizz.{TAG:0000:0004:}Aqui na Grizzco, tentamos tornar\\no mundo um lugar melhor, entende?\\nE precisamos de jovens talentos\\ncomo você para isso.{TAG:0000:0004:}É só um trabalho braçal comum,\\nmas é por uma boa causa,\\ne nós pagamos bem.{TAG:0000:0004:}Então, o que me diz, garoto?\\nO próximo barco de treino já vai sair.{TAG:0000:0004:}Pronto para fazer parte de algo\\nmaior que você?",
+  "CommonMsg_USen.release/TalkLobbyCoop.msbt#0002": "Bem-vindo de volta, garoto.\\nBom trabalho lá fora. Você tem\\num futuro brilhante na Grizzco.{TAG:0000:0004:}Acho que já está pronto para\\na ação, mas preciso te fazer\\nmais um curso de treinamento.\\nLeis trabalhistas e tal.{TAG:0000:0004:}Certo, só preciso que você leia\\neste manual de 338 páginas—\\nHã?{TAG:0000:0004:}Bem, parece que o próximo barco\\njá vai sair, então digamos que\\nvocê já leu.{TAG:0000:0004:}É nadar ou afundar, eu digo!\\nVocê aprende mais treinando\\nno campo mesmo.",
+  "CommonMsg_USen.release/TalkLobbyCoop.msbt#0003": "Parabéns, garoto. Você se formou\\nno curso de treinamento da\\nGrizzco Industries para\\ncoletar Ovos de Poder.{TAG:0000:0004:}Agora, junte-se a outros\\ntrabalhadores para colher\\nOvos Dourados... e blá blá blá\\nmudar o mundo e tal.{TAG:0000:0004:}Olha, garoto. Sinceramente, você\\nainda é inexperiente e precisa\\ntreinar mais, mas preciso de você\\nno campo.{TAG:0000:0004:}Além disso, lá fora, cada\\nonda é diferente... assim como\\no mar. Não existe treino para o\\nmar.{TAG:0000:0004:}Boa sorte lá fora, garoto.",
+  "CommonMsg_USen.release/TalkLobbyCoop.msbt#0004": "Bem-vindo à Grizzco Industries.\\nE parabéns por dar o primeiro\\npasso rumo à segurança financei—{TAG:0000:0004:}Ah, você é novato. Olha, eu até\\nte contratava, mas é ilegal.\\nAlém disso, seria só um peso.{TAG:0000:0004:}Volte quando tiver alcançado\\n{TAG:0000:0003:0000}nível 4{TAG:0000:0003:ffff}, e eu te dou um emprego."
+}

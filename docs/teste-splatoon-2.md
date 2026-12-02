@@ -1,6 +1,6 @@
 # Teste local — Splatoon 2 PT-BR
 
-Foi criado um overlay parcial para a versão 5.5.2, com 7.352 traduções nos arquivos `CommonMsg_USen.release.szs` e `LayoutMsg_USen.release.szs`. Inclui menus, diálogos do modo herói, materiais da Octo Expansion, mensagens de batalha e Salmon Run. As demais entradas continuam em inglês.
+Foi criado um overlay completo para a versão 5.5.2, com 9.211 traduções nos arquivos `CommonMsg_USen.release.szs` e `LayoutMsg_USen.release.szs`. Inclui menus, diálogos do modo herói, materiais da Octo Expansion, mensagens de batalha e Salmon Run. A revisão de layout segue em andamento.
 
 Após o primeiro teste, algumas frases foram encurtadas. A checagem automática não encontrou mais linhas muito maiores que as originais, mas só o teste visual confirma se cada caixa e glifo está correto.
 

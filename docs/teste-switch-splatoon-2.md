@@ -17,4 +17,4 @@ Requisitos para este pacote:
 - Idioma do jogo em inglês dos EUA (`USen`), que é o arquivo-fonte modificado.
 - Reiniciar o jogo depois de copiar os arquivos.
 
-O overlay é parcial e o restante do texto continuará em inglês. Teste somente offline/campanha; não use mods em partidas online. Para desativar, remova ou desative apenas este overlay do cartão SD.
+O overlay está completo; a revisão de layout segue em andamento. Teste somente offline/campanha; não use mods em partidas online. Para desativar, remova ou desative apenas este overlay do cartão SD.
