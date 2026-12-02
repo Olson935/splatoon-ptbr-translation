@@ -15,6 +15,7 @@ Registre aqui termos recorrentes e decisões que devem permanecer consistentes n
 | Booyah! | Booyah! | Comando de comunicação da equipe. | Splatoon 2 |
 | Agent 8 | Agente 8 | Personagem jogável da Octo Expansion. | Splatoon 2 |
 | Power Eggs | Ovos de Poder | Moeda/coletável da campanha. | Splatoon 2 |
+| Golden Eggs | Ovos Dourados | Objetivo/coletável do Salmon Run. | Splatoon 2 |
 | Sting Ray | Raio de Tinta | Especial de disparo contínuo. | Splatoon 2 |
 | Rolonium | Rolonium | Objeto cilíndrico da campanha; manter o nome do jogo. | Splatoon 2 |
 | Octopod | Octópode | Inimigo da campanha. | Splatoon 2 |
