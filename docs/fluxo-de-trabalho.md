@@ -4,7 +4,7 @@
 2. **Catalogar:** extraia somente os textos necessários de uma cópia própria e mantenha os arquivos originais fora do projeto.
 3. **Traduzir:** preserve identificadores e marcadores de formatação; use contexto e notas para ambiguidades.
 4. **Revisar:** confira consistência com o glossário, tamanho de texto e acentuação.
-5. **Integrar e testar:** aplique a tradução localmente com ferramentas apropriadas à build e verifique no jogo. Documente limitações e compatibilidade.
+5. **Integrar e validar:** aplique a tradução localmente com ferramentas apropriadas à build e verifique no jogo. Documente limitações e compatibilidade.
 6. **Publicar com cuidado:** distribua apenas patches/arquivos de tradução permitidos, nunca os dados originais do jogo, dumps ou chaves.
 
 ## Registro de build

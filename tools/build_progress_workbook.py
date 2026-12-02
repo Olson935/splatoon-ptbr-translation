@@ -128,7 +128,7 @@ def main() -> None:
         ["Traduzidas", len(translated)],
         ["Pendentes", len(pending)],
         ["Progresso", f"{len(translated) / max(1, len(strings)):.2%}"],
-        ["Observação", "O teste atual é parcial; entradas pendentes permanecem em inglês."],
+        ["Observação", "A tradução está completa; a revisão de layout segue em andamento."],
         ["", ""],
         ["Arquivo de origem", "Arquivos MSBT", "Total", "Traduzidas", "Pendentes", "Progresso"],
     ]

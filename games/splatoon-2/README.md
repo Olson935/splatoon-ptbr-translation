@@ -9,4 +9,4 @@ Os arquivos-fonte de mensagens e interface estão em `../../private-input/splato
 
 O catálogo foi extraído de `CommonMsg_USen.release.szs` e `LayoutMsg_USen.release.szs`; consulte `../../docs/extracao-splatoon-2.md` para detalhes e validações.
 
-Overlay completo de teste: `../../dist/Splatoon2-PTBR-Test/`. Ele também foi copiado para a pasta de mods do Eden em `load/01003BC0000A0000/Splatoon2-PTBR-Test/`. Instruções: `../../docs/teste-splatoon-2.md`.
+Overlay completo: `../../dist/Splatoon2-PTBR/`. Ele também foi copiado para a pasta de mods do Eden em `load/01003BC0000A0000/Splatoon2-PTBR/`. Instruções: `../../docs/instalacao-eden-splatoon-2.md`.

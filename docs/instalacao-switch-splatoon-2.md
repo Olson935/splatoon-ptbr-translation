@@ -1,8 +1,8 @@
-# Teste no Nintendo Switch
+# Instalação no Nintendo Switch
 
 O pacote do Eden (`load/<title-id>/...`) não pode ser copiado diretamente para o Switch. Para Atmosphère/LayeredFS, use o ZIP:
 
-`dist/Splatoon2-PTBR-Test-Switch.zip`
+`dist/Splatoon2-PTBR-Switch.zip`
 
 Extraia o conteúdo do ZIP na raiz do cartão SD. O overlay deve ficar assim:
 
@@ -17,4 +17,4 @@ Requisitos para este pacote:
 - Idioma do jogo em inglês dos EUA (`USen`), que é o arquivo-fonte modificado.
 - Reiniciar o jogo depois de copiar os arquivos.
 
-O overlay está completo; a revisão de layout segue em andamento. Teste somente offline/campanha; não use mods em partidas online. Para desativar, remova ou desative apenas este overlay do cartão SD.
+O overlay está completo; a revisão de layout segue em andamento. Use somente offline/campanha; não use mods em partidas online. Para desativar, remova ou desative apenas este overlay do cartão SD.

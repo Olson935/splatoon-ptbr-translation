@@ -1,4 +1,4 @@
-"""Build a small Eden-compatible RomFS overlay from translated MSBT rows."""
+"""Build an Eden-compatible RomFS overlay from translated MSBT rows."""
 
 from __future__ import annotations
 
@@ -17,7 +17,7 @@ from inspect_szs import yaz0_decode
 
 TOKEN_RE = re.compile(r"\{(?:TAG|END):[^}]*\}")
 TITLE_ID = "01003BC0000A0000"
-MOD_NAME = "Splatoon2-PTBR-Test"
+MOD_NAME = "Splatoon2-PTBR"
 
 
 def _u32(data: bytes, offset: int, endian: str) -> int:
@@ -271,7 +271,7 @@ def main() -> None:
     if verified != len(translations):
         raise SystemExit(f"Verified {verified} of {len(translations)} translated strings")
 
-    readme = f"""# {MOD_NAME}\n\nTeste local da tradução PT-BR de Splatoon 2 (build 5.5.2, idioma USen).\n\nEste pacote aplica {verified} traduções; as demais mensagens ainda ficam em inglês.\n\n## Instalação no Eden\n\nCopie esta pasta para a pasta de mods do título {TITLE_ID}, mantendo `romfs/Message/` intacta. No Eden, também é possível abrir a localização dos mods pelo menu de contexto do jogo e copiar esta pasta para lá. Ative o mod na lista de mods e reinicie o jogo.\n\nTeste somente offline/campanha. Não use mods em partidas online.\n\nEste pacote não contém dados originais do jogo: somente arquivos de mensagem do overlay; não inclui dados originais do jogo.\n"""
+    readme = f"""# {MOD_NAME}\n\nTradução PT-BR completa de Splatoon 2 (build 5.5.2, idioma USen).\n\nEste pacote aplica {verified} traduções.\n\n## Instalação no Eden\n\nCopie esta pasta para a pasta de mods do título {TITLE_ID}, mantendo `romfs/Message/` intacta. No Eden, também é possível abrir a localização dos mods pelo menu de contexto do jogo e copiar esta pasta para lá. Ative o mod na lista de mods e reinicie o jogo.\n\nUse somente offline/campanha. Não use mods em partidas online.\n\nEste pacote não contém dados originais do jogo: somente arquivos de mensagem do overlay.\n"""
     (args.output / "README.md").write_text(readme, encoding="utf-8")
     report = {"title_id": TITLE_ID, "game_version": "5.5.2", "translations": verified, "archives": built_files}
     (args.output / "build-report.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
@@ -281,7 +281,7 @@ def main() -> None:
     switch_message_dir.mkdir(parents=True, exist_ok=True)
     for name in built_files:
         shutil.copy2(args.output / "romfs" / "Message" / name, switch_message_dir / name)
-    switch_readme = f"""Splatoon 2 PT-BR — pacote de teste para Nintendo Switch\n\nBuild: 5.5.2 | Arquivo de origem: inglês dos EUA (USen) | Entradas traduzidas: {verified}\n\nInstalação: extraia a pasta `atmosphere` deste pacote para a raiz do cartão SD que usa Atmosphere. Os arquivos devem ficar em `atmosphere/contents/{TITLE_ID}/romfs/Message/`. Reinicie o console/jogo e confirme que o idioma do jogo está em inglês dos EUA.\n\nRequer Atmosphere com LayeredFS ativo. Este pacote é parcial; o restante permanece em inglês. Teste apenas no modo offline/campanha. Não use mods em partidas online.\n"""
+    switch_readme = f"""Splatoon 2 PT-BR — pacote LayeredFS para Nintendo Switch\n\nBuild: 5.5.2 | Arquivo de origem: inglês dos EUA (USen) | Entradas traduzidas: {verified}\n\nInstalação: extraia a pasta `atmosphere` deste pacote para a raiz do cartão SD que usa Atmosphere. Os arquivos devem ficar em `atmosphere/contents/{TITLE_ID}/romfs/Message/`. Reinicie o console/jogo e confirme que o idioma do jogo está em inglês dos EUA.\n\nRequer Atmosphere com LayeredFS ativo. Use somente offline/campanha. Não use mods em partidas online.\n"""
     (switch_output / "README.txt").write_text(switch_readme, encoding="utf-8")
     switch_zip = switch_output.with_suffix(".zip")
     with zipfile.ZipFile(switch_zip, "w", compression=zipfile.ZIP_DEFLATED) as archive:

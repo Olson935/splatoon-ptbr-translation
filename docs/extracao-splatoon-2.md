@@ -9,4 +9,4 @@
 
 O extrator descompacta Yaz0, lê os arquivos SARC/MSBT, mantém os IDs e labels, representa códigos de controle como `{TAG:...}` / `{END:...}` e converte quebras de linha explícitas para `\n`. O aplicador de lotes recusa traduções que omitam esses marcadores.
 
-Os arquivos originais ficam em `private-input/` e não devem ser incluídos em commits nem distribuídos. O CSV é um catálogo de trabalho; a tradução ainda precisa de revisão, testes de tamanho/layout e posterior integração no formato do jogo.
+Os arquivos originais ficam em `private-input/` e não devem ser incluídos em commits nem distribuídos. O CSV é um catálogo de trabalho; a tradução ainda precisa de revisão de tamanho/layout e posterior integração no formato do jogo.
