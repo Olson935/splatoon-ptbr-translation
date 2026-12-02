@@ -1,0 +1,11 @@
+{
+  "CommonMsg_USen.release/CuiMsgWin.msbt#0062": "A sala do seu amigo está cheia!",
+  "CommonMsg_USen.release/CuiMsgWin.msbt#0096": "O Teste Global de Splatoon 2 não começou.",
+  "CommonMsg_USen.release/CuiMsgWin.msbt#0125": "Esta caixa de correio serve para fazer\\ndesenhos e publicá-los nas redes sociais.\\nEles podem ser vistos por outros jogadores,\\nentão não publique dados pessoais nem\\nconteúdo impróprio. Seus desenhos podem\\naparecer como placas ou grafite na Praça\\nInkopolis.",
+  "CommonMsg_USen.release/CuiMsgWin.msbt#0126": "Você não pode publicar desenhos nas redes\\nsociais porque não está conectado à Internet\\nou a Comunicação com Outros está restrita\\npelo Controle dos Pais. Seus desenhos\\naparecerão como placas e grafite visíveis\\nsó para você.",
+  "CommonMsg_USen.release/CuiMsgWin.msbt#0130": "Você pode encomendar equipamentos mesmo\\nquando não está jogando pelo serviço\\nonline SplatNet 2.",
+  "CommonMsg_USen.release/CuiMsgWin.msbt#0137": "             ～FECHADO PARA NEGÓCIOS～\\n\\nNão contratamos agora, mas logo estaremos!\\nPara saber da próxima sessão do Salmon Run,\\naperte {TAG:0002:0019:4600000000000000} para abrir o menu\\ne veja a aba Etapas. \\n\\n\"Construindo um amanhã melhor para Inkopolis.\"\\n\t\t\t- Grizzco Industries",
+  "CommonMsg_USen.release/CuiMsgWin.msbt#0143": "Para entrar nesta área, você precisa da\\nversão completa de Splatoon 2.\\n\\nCompre o jogo completo na Nintendo eShop.",
+  "CommonMsg_USen.release/CuiMsgWin.msbt#0152": "Para prosseguir, você precisa da\\nversão completa de Splatoon 2.\\n\\nCompre o jogo completo na Nintendo eShop.",
+  "CommonMsg_USen.release/CuiMsgWin.msbt#0159": "A Splatoon 2: Special Demo 2020 terminou.\\n\\nComprar a versão completa de Splatoon 2\\npermite transferir seu save da Splatoon 2:\\nSpecial Demo 2020 e continuar jogando.\\n\\nCompre o jogo completo na Nintendo eShop."
+}
